@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume Analyzer",
+  "description": "A modern AI-powered resume analysis tool to optimize your job search with ATS compatibility checks, skill matching, and tailored suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
